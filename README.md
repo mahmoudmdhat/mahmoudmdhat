@@ -14,6 +14,8 @@ Right now: **Codgoo** full-time (Falkool World, Warda) and **UD-Tech** part-time
 **Falkool World** — kids' education platform for schools (Arabic/English): lessons by grade, quizzes, points and leaderboard, Parents Corner, screenshot and screen-recording protection.  
 [Google Play](https://play.google.com/store/apps/details?id=com.codgoo.falkool) · [App Store](https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%84%D9%83%D9%88%D9%84-falkool-world/id6797424084)
 
+**GXPER** — esports & sports tournaments: registration, brackets, match results, leaderboards, shareable PDF profile cards. Pending release.
+
 **Takkeh** — delivery with live maps and in-app chat. 10K+ downloads in the first year.  
 [Google Play](https://play.google.com/store/apps/details?id=com.mah852.takha) · [App Store](https://apps.apple.com/eg/app/takka/id6502396946)
 
@@ -40,7 +42,7 @@ Also on both stores: **Cleaning World**. Alter and MLM are pending release.
 ## Experience
 
 - **Codgoo** — Flutter Developer, full-time (Dec 2023 – Present) · Falkool World, Warda, Ala Qdk, Dobzz
-- **UD-Tech** — Flutter Developer, part-time (Nov 2024 – Present) · UDH, Alter, MLM, Codency
+- **UD-Tech** — Flutter Developer, part-time (Nov 2024 – Present) · UDH, Codency, GXPER, Alter, MLM
 - **Freelance** — independent projects · Takkeh, Cleaning World, ASL
 
 ## Stack
