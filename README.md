@@ -9,7 +9,7 @@ Flutter engineer. I ship production iOS and Android apps — marketplaces, deliv
 
 3+ years as a Flutter developer. Clean Architecture, BLoC / Riverpod, payments, maps, Firebase, real-time updates, Play Store and App Store releases.
 
-Right now: **Codgoo** full-time (Falkool World) and **UD-Tech** part-time (UDH, Alter, MLM, Codency).
+Right now: **Codgoo** full-time (Falkool World, Warda) and **UD-Tech** part-time (UDH, Alter, MLM, Codency).
 
 **Falkool World** — kids' education platform for schools (Arabic/English): lessons by grade, quizzes, points and leaderboard, Parents Corner, screenshot and screen-recording protection.  
 [Google Play](https://play.google.com/store/apps/details?id=com.codgoo.falkool) · [App Store](https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%84%D9%83%D9%88%D9%84-falkool-world/id6797424084)
@@ -35,14 +35,12 @@ Right now: **Codgoo** full-time (Falkool World) and **UD-Tech** part-time (UDH, 
 **Ala Qdk** — two-sided food delivery (customer + seller). Payments, live order tracking, seller dashboard for 200+ vendors. Checkout time down 30%.  
 [Google Play](https://play.google.com/store/apps/details?id=com.codgoo.alaaqadik) · [App Store](https://apps.apple.com/eg/app/ala-qdk-%D8%B9%D9%84%D9%89-%D9%82%D8%AF%D9%83/id6743190244) · Seller: [Play](https://play.google.com/store/apps/details?id=com.codgoo.seller_alaa_qadik) · [App Store](https://apps.apple.com/eg/app/ala-qdk-seller-%D8%B9%D9%84%D9%89-%D9%82%D8%AF%D9%83/id6743190165)
 
-Also on both stores: **Matlop**, **Cleaning World**. Alter and MLM are pending release.
+Also on both stores: **Cleaning World**. Alter and MLM are pending release.
 
 ## Experience
 
-- **Codgoo** — Flutter Developer, full-time (Jul 2026 – Present) · Falkool World
+- **Codgoo** — Flutter Developer, full-time (Dec 2023 – Present) · Falkool World, Warda, Ala Qdk, Dobzz
 - **UD-Tech** — Flutter Developer, part-time (Nov 2024 – Present) · UDH, Alter, MLM, Codency
-- **YouVision Technologies** — Flutter Developer (Jan 2025 – Jul 2026) · Warda, Matlop
-- **Codgoo** — Flutter Developer (Dec 2023 – Dec 2024) · Ala Qdk, Dobzz
 - **Freelance** — independent projects · Takkeh, Cleaning World, ASL
 
 ## Stack
