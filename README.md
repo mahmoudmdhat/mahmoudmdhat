@@ -14,8 +14,8 @@ Right now: **Codgoo** full-time (Falkool World, Nathefah) and **UD-Tech** part-t
 **Falkool World** — kids' education platform for schools (Arabic/English): lessons by grade, quizzes, points and leaderboard, Parents Corner, screenshot and screen-recording protection.  
 [Google Play](https://play.google.com/store/apps/details?id=com.codgoo.falkool) · [App Store](https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%84%D9%83%D9%88%D9%84-falkool-world/id6797424084)
 
-**Nathefah** — laundry on-demand (customer, laundry vendor and driver apps): AI order chat that turns typed or spoken requests into a priced order, AI help assistant in the vendor app, live driver tracking, PayFort / Moyasar / Samsung Pay.  
-[Google Play](https://play.google.com/store/apps/details?id=com.user.nathefah)
+**Nathefah** — laundry on-demand, three apps (customer, laundry vendor, driver). Two ways to order: add pieces to the cart, set the location and pay, or speak to the AI and it builds the cart and goes straight to payment. AI help assistant in the vendor app, live driver tracking, PayFort / Moyasar / Samsung Pay.  
+[Google Play](https://play.google.com/store/apps/details?id=com.user.nathefah) · [App Store](https://apps.apple.com/eg/app/nathefah-%D9%86%D8%B8%D9%8A%D9%81%D8%A9/id6759858010) · Vendor: [App Store](https://apps.apple.com/eg/app/nathefah-laundry/id6760828451) · Driver: [App Store](https://apps.apple.com/eg/app/nathefah-delivery/id6760827713)
 
 **GXPER** — esports & sports tournaments: registration, brackets, match results, leaderboards, shareable PDF profile cards. Pending release.
 
