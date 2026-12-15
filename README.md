@@ -9,10 +9,13 @@ Flutter engineer. I ship production iOS and Android apps — marketplaces, deliv
 
 3+ years as a Flutter developer. Clean Architecture, BLoC / Riverpod, payments, maps, Firebase, real-time updates, Play Store and App Store releases.
 
-Right now: **Codgoo** full-time (Falkool World, Warda) and **UD-Tech** part-time (UDH, Alter, MLM, Codency).
+Right now: **Codgoo** full-time (Falkool World, Nathefah) and **UD-Tech** part-time (UDH, Alter, MLM, Codency).
 
 **Falkool World** — kids' education platform for schools (Arabic/English): lessons by grade, quizzes, points and leaderboard, Parents Corner, screenshot and screen-recording protection.  
 [Google Play](https://play.google.com/store/apps/details?id=com.codgoo.falkool) · [App Store](https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%84%D9%83%D9%88%D9%84-falkool-world/id6797424084)
+
+**Nathefah** — laundry on-demand (customer, laundry vendor and driver apps): AI order chat that turns typed or spoken requests into a priced order, AI help assistant in the vendor app, live driver tracking, PayFort / Moyasar / Samsung Pay.  
+[Google Play](https://play.google.com/store/apps/details?id=com.user.nathefah)
 
 **GXPER** — esports & sports tournaments: registration, brackets, match results, leaderboards, shareable PDF profile cards. Pending release.
 
@@ -41,7 +44,7 @@ Also on both stores: **Cleaning World**. Alter and MLM are pending release.
 
 ## Experience
 
-- **Codgoo** — Flutter Developer, full-time (Dec 2023 – Present) · Falkool World, Warda, Ala Qdk, Dobzz
+- **Codgoo** — Flutter Developer, full-time (Dec 2023 – Present) · Falkool World, Nathefah, Dobzz, Warda, Ala Qdk
 - **UD-Tech** — Flutter Developer, part-time (Nov 2024 – Present) · UDH, Codency, GXPER, Alter, MLM
 - **Freelance** — independent projects · Takkeh, Cleaning World, ASL
 
